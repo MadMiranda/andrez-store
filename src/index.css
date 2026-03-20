@@ -1,0 +1,31 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background-color: #0a0a0a;
+  color: white;
+}
+
+/* TEXTOS */
+h1, h2, h3 {
+  font-weight: 500;
+}
+
+p {
+  color: #a1a1aa;
+}
+
+/* BOTONES */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
